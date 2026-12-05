@@ -1,0 +1,6 @@
+{
+  "name": "Relay Desk",
+  "description": "A low-contrast device and workspace task automation workbench powered by Gemini 3.1 Flash-Lite with per-action permission prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
